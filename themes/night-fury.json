@@ -2,6 +2,7 @@
 	"$schema": "https://zed.dev/schema/themes/v0.2.0.json",
 	"name": "Night Fury",
 	"author": "Ilakhan Adilov",
+	"description": "A true-black, high-contrast Zed theme built for OLED screens and low-light coding.",
 	"themes": [
 		{
 			"name": "Night Fury",
@@ -27,7 +28,7 @@
 				"border.selected": "#3994BC33",
 				"border.transparent": "#00000000",
 				"border.disabled": "#33353680",
-				"element.background": "#242526ff",
+				"element.background": "#000000FF",
 				"element.hover": "#FFFFFF18",
 				"element.active": "#4B4C4Dff",
 				"element.selected": "#3994BC26",
@@ -60,15 +61,15 @@
 				"panel.background": "#000000FF",
 				"panel.focused_border": "#3994BCb3",
 				"pane.focused_border": "#3994BCb3",
-				"scrollbar.thumb.background": "#83848533",
-				"scrollbar.thumb.hover_background": "#83848566",
+				"scrollbar.thumb.background": "#1C1C1CB5",
+				"scrollbar.thumb.hover_background": "#1C1C1CFF",
 				"scrollbar.thumb.border": "#83848566",
 				"scrollbar.track.background": "#00000000",
 				"scrollbar.track.border": "#2A2B2Cff",
 				"editor.foreground": "#BBBEBFff",
 				"editor.background": "#000000FF",
 				"editor.gutter.background": "#000000FF",
-				"editor.subheader.background": "#121314ff",
+				"editor.subheader.background": "#000000FF",
 				"editor.active_line.background": "#0F0F0FFF",
 				"editor.highlighted_line.background": "#242526ff",
 				"editor.line_number": "#858889ff",
@@ -511,14 +512,13 @@
 				},
 				"panel.overlay_background": "#000000FF",
 				"panel.overlay_hover": "#000000FF",
-				"minimap.thumb.background": "#83848533",
-				"minimap.thumb.hover_background": "#83848566",
+				"minimap.thumb.background": "#1C1C1CB5",
+				"minimap.thumb.hover_background": "#1C1C1CFF",
 				"minimap.thumb.border": "#83848566",
 				"version_control.renamed": "#48A0C7ff",
 				"version_control.conflict": "#e5ba7dff",
 				"version_control.ignored": "#555555ff"
 			}
 		}
-	],
-	"description": "A true-black, high-contrast Zed theme built for OLED screens and low-light coding."
+	]
 }
