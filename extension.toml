@@ -1,6 +1,6 @@
 id = "night-fury"
 name = "Night Fury"
-version = "1.0.0"
+version = "1.1.0"
 schema_version = 1
 authors = ["Ilakhan Adilov <mr.corvo.dev@gmail.com>"]
 description = "A true-black, high-contrast Zed theme built for OLED screens and low-light coding."

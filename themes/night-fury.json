@@ -205,7 +205,7 @@
 				],
 				"syntax": {
 					"attribute": {
-						"color": "#BBBEBF",
+						"color": "#9CDCFEFF",
 						"font_style": null,
 						"font_weight": null
 					},
@@ -380,17 +380,17 @@
 						"font_weight": null
 					},
 					"punctuation": {
-						"color": "#BBBEBF",
+						"color": "#808080",
 						"font_style": null,
 						"font_weight": null
 					},
 					"punctuation.bracket": {
-						"color": "#BBBEBF",
+						"color": "#808080",
 						"font_style": null,
 						"font_weight": null
 					},
 					"punctuation.delimiter": {
-						"color": "#BBBEBF",
+						"color": "#808080",
 						"font_style": null,
 						"font_weight": null
 					},
@@ -405,7 +405,7 @@
 						"font_weight": null
 					},
 					"punctuation.special": {
-						"color": "#FFFFFF",
+						"color": "#808080",
 						"font_style": null,
 						"font_weight": null
 					},
@@ -420,27 +420,27 @@
 						"font_weight": null
 					},
 					"string": {
-						"color": "#a5d6ff",
+						"color": "#CE9178",
 						"font_style": null,
 						"font_weight": null
 					},
 					"string.escape": {
-						"color": "#d7ba7d",
+						"color": "#569CD6",
 						"font_style": null,
 						"font_weight": null
 					},
 					"string.regex": {
-						"color": "#a5d6ff",
+						"color": "#CE9178",
 						"font_style": null,
 						"font_weight": null
 					},
 					"string.special": {
-						"color": "#a5d6ff",
+						"color": "#CE9178",
 						"font_style": null,
 						"font_weight": null
 					},
 					"string.special.symbol": {
-						"color": "#569cd6",
+						"color": "#CE9178",
 						"font_style": null,
 						"font_weight": null
 					},
@@ -455,7 +455,7 @@
 						"font_weight": null
 					},
 					"text.literal": {
-						"color": "#79c0ff",
+						"color": "#CE9178",
 						"font_style": null,
 						"font_weight": null
 					},
@@ -475,7 +475,7 @@
 						"font_weight": null
 					},
 					"variable": {
-						"color": "#c9d1d9",
+						"color": "#9CDCFE",
 						"font_style": null,
 						"font_weight": null
 					},
